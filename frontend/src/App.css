@@ -1,0 +1,44 @@
+body {
+  background-color: #f4f6f8 !important;
+  color: #212529 !important;
+  display: block !important;
+}
+
+.tabela-wrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.tabela-casos {
+  margin-bottom: 0 !important;
+  vertical-align: middle;
+}
+
+.tabela-casos > thead > tr > th {
+  background-color: #f8fafc !important;
+  color: #475569 !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid #dee2e6 !important;
+  padding: 0.9rem 1rem !important;
+}
+
+.tabela-casos > tbody > tr > td {
+  padding: 0.85rem 1rem !important;
+  border-color: #f1f5f9 !important;
+}
+
+.tabela-casos > tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.modal-content {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
